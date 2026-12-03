@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Kertara</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Space+Grotesk:wght@400;500;700&family=Syne:ital,wght@0,700;0,800;1,800&family=Unbounded:wght@800;900&display=swap">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="icon"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23000000'/%3E%3C/svg%3E">
+</head>
+
+<body>
+
+    <main class="site-main">
+        <section class="subpage-head">
+            <div class="container">
+                <div class="breadcrumbs">
+                    <a href="../" class="btn-back" data-back>&larr; Back</a>
+                    <span>|</span>
+                    <a href="../">Home</a>
+                    <span>&gt;</span>
+                    <span>Gallery</span>
+                </div>
+                <h1 class="subpage-title">Activity Gallery</h1>
+                <p class="subpage-lead">Click on an image to enlarge.</p>
+            </div>
+        </section>
+
+        <section class="gallery-wrap">
+            <div class="container">
+                <div class="gallery-grid">
+                    <div class="gallery-empty-box">
+                        <p>No picture here</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <nav class="page-transport" aria-label="Page navigation">
+            <div class="container page-transport-inner">
+                <div class="transport-group">
+                    <a href="../" class="transport-link">&larr; Home</a>
+                    <a href="../projects/" class="transport-link">Project List</a>
+                </div>
+                <div class="transport-group">
+                    <a href="../team/" class="transport-link">Team &rarr;</a>
+                    <a href="../values/" class="transport-link">Our Values &rarr;</a>
+                </div>
+            </div>
+        </nav>
+    </main>
+
+    <div id="lightbox" class="lightbox">
+        <img id="lightbox-content" class="lightbox-content" src="" alt="Enlarge">
+    </div>
+
+    <div id="footer-placeholder"></div>
+
+    <script src="../js/components.js"></script>
+    <script src="../js/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kertara Messenger - Kertara</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Space+Grotesk:wght@400;500;700&family=Syne:ital,wght@0,700;0,800;1,800&family=Unbounded:wght@800;900&display=swap">
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="icon"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23000000'/%3E%3C/svg%3E">
+</head>
+
+<body>
+
+    <main class="site-main">
+        <section class="subpage-head">
+            <div class="container">
+                <div class="breadcrumbs">
+                    <a href="../" class="btn-back" data-back>&larr; Back</a>
+                    <span>|</span>
+                    <a href="../../">Home</a>
+                    <span>&gt;</span>
+                    <a href="../">Projects</a>
+                    <span>&gt;</span>
+                    <span>Kertara Messenger</span>
+                </div>
+
+                <h1 class="subpage-title">Kertara Messenger <span style="font-size: 0.36em; font-family: var(--font-mono); font-weight: 700; vertical-align: middle;">(v0.1.0-alpha)</span></h1>
+
+                <p class="subpage-lead" style="margin-bottom: 1rem;"><strong>Description:</strong> A privacy-focused communication platform that prioritizes user data security through end-to-end encryption and anonymous routing via the Tor network. This project is now <strong>Open Source</strong>, promoting transparency and community collaboration.</p>
+                <p class="subpage-lead"><strong>Status:</strong> Alpha testing phase.</p>
+
+                <div class="section-jump-bar" aria-label="Jump to section">
+                    <span class="section-jump-label">Jump to:</span>
+                    <a href="#features">Key Features &darr;</a>
+                    <a href="#setup">Installation &amp; Development &darr;</a>
+                    <a href="#status">Project Status &darr;</a>
+                    <a href="#download">Ready to Test? &darr;</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="features" class="detail-band">
+            <div class="container">
+                <div class="detail-split">
+                    <h2 class="detail-sticky-title">Key Features</h2>
+                    <ul class="feature-stack">
+                        <li><strong>End-to-End Encryption:</strong> All messages are encrypted directly on your device; only you and the recipient can read them.</li>
+                        <li><strong>Maximum Privacy:</strong> Integrated with the Tor network to keep your identity and physical location hidden from surveillance.</li>
+                        <li><strong>Local Data Storage:</strong> Your contact list and security keys are stored locally on your device. Your privacy is our priority.</li>
+                        <li><strong>Full Control:</strong> You retain complete control over your identity and contact list without any third-party interference.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="setup" class="detail-band">
+            <div class="container">
+                <h2 class="quirky-h2" style="margin-bottom: 2rem;">Installation &amp; Development</h2>
+                <div class="install-columns">
+                    <div class="install-block">
+                        <h3>For Users</h3>
+                        <ol>
+                            <li>Download the latest release from the <a href="https://github.com/kertara/kertara-messenger/releases" class="inline-link">Releases page</a>.</li>
+                            <li>Extract the files to a folder on your computer.</li>
+                            <li><strong>Important:</strong> Download the required Tor Expert Bundle based on your system architecture and extract it into the project folder:
+                                <ul>
+                                    <li><a href="https://archive.torproject.org/tor-package-archive/torbrowser/15.0.17/tor-expert-bundle-windows-x86_64-15.0.17.tar.gz" class="inline-link">Tor Expert Bundle (x86_64)</a></li>
+                                    <li><a href="https://archive.torproject.org/tor-package-archive/torbrowser/15.0.17/tor-expert-bundle-windows-i686-15.0.17.tar.gz" class="inline-link">Tor Expert Bundle (i686)</a></li>
+                                </ul>
+                            </li>
+                            <li>Run <code>kertara-messenger-v0.1.0-alpha.exe</code>.</li>
+                            <li>Wait for the Tor network initialization to reach 100%.</li>
+                        </ol>
+                    </div>
+
+                    <div class="install-block">
+                        <h3>For Developers (Contributors)</h3>
+                        <p>To run the application from the source code:</p>
+                        <ol>
+                            <li>
+                                Clone this repository:
+                                <div class="cmd-inline">
+                                    <code>git clone https://github.com/kertara/kertara-messenger.git</code>
+                                    <button type="button" class="btn-copy-code" data-copy="git clone https://github.com/kertara/kertara-messenger.git">Copy</button>
+                                </div>
+                            </li>
+                            <li>Download the appropriate Tor Expert Bundle from the links provided above and extract it into the cloned directory.</li>
+                            <li>
+                                Install the required dependencies:
+                                <div class="cmd-inline">
+                                    <code>pip install -r requirements.txt</code>
+                                    <button type="button" class="btn-copy-code" data-copy="pip install -r requirements.txt">Copy</button>
+                                </div>
+                            </li>
+                            <li>
+                                Run the application:
+                                <div class="cmd-inline">
+                                    <code>python main.py</code>
+                                    <button type="button" class="btn-copy-code" data-copy="python main.py">Copy</button>
+                                </div>
+                            </li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="status" class="detail-band">
+            <div class="container">
+                <div class="install-columns">
+                    <div>
+                        <h2 class="quirky-h2">Project Status (Alpha)</h2>
+                        <p class="editorial-prose">This application is currently in the <strong>Alpha</strong> testing phase. Bugs and technical issues may occur. We highly appreciate your feedback and encourage you to report any bugs or suggest features via the <a href="https://github.com/kertara/kertara-messenger/issues" class="inline-link">GitHub Issue Tracker</a>.</p>
+                    </div>
+                    <div>
+                        <h2 class="quirky-h2">License</h2>
+                        <p class="editorial-prose">This project is open-source and licensed under the <strong>MIT License</strong>. You are permitted to use, modify, and distribute this code in accordance with the terms specified in the <a href="https://github.com/kertara/kertara-messenger/blob/main/LICENSE" class="inline-link">LICENSE</a> file.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="download" class="test-callout-band">
+            <div class="container">
+                <div class="test-callout-inner">
+                    <div>
+                        <h3 class="test-callout-title">Ready to Test?</h3>
+                        <p style="margin: 0; font-size: 1.05rem;"><strong>Note:</strong> Use this software for educational and experimental purposes only.</p>
+                    </div>
+                    <div class="action-row">
+                        <a href="https://github.com/kertara/kertara-messenger/releases/download/v0.1.0-alpha/kertara-messenger-v0.1.0-alpha.rar" class="zine-btn zine-btn-inverted">
+                            <span>Download (Alpha)</span>
+                            <span aria-hidden="true">&darr;</span>
+                        </a>
+                        <a href="https://github.com/kertara/kertara-messenger" class="zine-btn zine-btn-inverted" style="background: transparent; color: var(--paper);">
+                            <span>View Source on GitHub</span>
+                            <span aria-hidden="true">&nearr;</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <nav class="page-transport" aria-label="Page navigation">
+            <div class="container page-transport-inner">
+                <div class="transport-group">
+                    <a href="../" class="transport-link">&larr; Project List</a>
+                    <a href="../../" class="transport-link">Home</a>
+                </div>
+                <div class="transport-group">
+                    <a href="../../contribute/" class="transport-link">How to Contribute &rarr;</a>
+                    <a href="../../team/" class="transport-link">Team &rarr;</a>
+                </div>
+            </div>
+        </nav>
+    </main>
+
+    <div id="footer-placeholder"></div>
+
+    <script src="../../js/components.js"></script>
+    <script src="../../js/main.js"></script>
+</body>
+
+</html>
+

@@ -1,0 +1,6 @@
+Options -Indexes
+
+ErrorDocument 403 /403/index.html
+ErrorDocument 404 /404/index.html
+ErrorDocument 500 /500/index.html
+ErrorDocument 503 /503/index.html

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects - Kertara</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Space+Grotesk:wght@400;500;700&family=Syne:ital,wght@0,700;0,800;1,800&family=Unbounded:wght@800;900&display=swap">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23000000'/%3E%3C/svg%3E">
+</head>
+
+<body>
+
+    <main class="site-main">
+        <section class="subpage-head">
+            <div class="container">
+                <div class="breadcrumbs">
+                    <a href="../" class="btn-back" data-back>&larr; Back</a>
+                    <span>|</span>
+                    <a href="../">Home</a>
+                    <span>&gt;</span>
+                    <span>Project List</span>
+                </div>
+                <div class="subpage-split-head">
+                    <div>
+                        <h1 class="subpage-title">Project List</h1>
+                        <p class="subpage-lead">Here is the software we are currently developing. Click on a project name to view its details.</p>
+                    </div>
+                    <aside class="sidebar-box">
+                        <h3>Project Assistance</h3>
+                        <ul class="sidebar-menu">
+                            <li><a href="mailto:contact@kertara.app">Report an Issue (Bug)</a></li>
+                        </ul>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <section class="projects-wrap">
+            <div class="container">
+                <div class="search-container">
+                    <input type="text" id="project-search" class="search-input" placeholder="Search project name..." aria-label="Search project name">
+                </div>
+
+                <div class="project-list">
+                    <a href="kertara-messenger/" class="project-item">
+                        <div>
+                            <span class="project-title">Kertara Messenger</span>
+                            <span class="project-status">Active (v0.1.0-alpha)</span>
+                        </div>
+                        <p class="project-desc">A Python-based application using Tor for secure connectivity.</p>
+                        <span class="project-arrow" aria-hidden="true">&rarr;</span>
+                    </a>
+
+                    <a href="https://chat.kertara.app" class="project-item">
+                        <div>
+                            <span class="project-title">Kertara Messenger (Web)</span>
+                            <span class="project-status">Closed Beta - Invited Members Only</span>
+                        </div>
+                        <p class="project-desc">Web-based beta portal accessible via chat.kertara.app.</p>
+                        <span class="project-arrow" aria-hidden="true">&nearr;</span>
+                    </a>
+                </div>
+                <div id="search-empty" class="search-empty">No matching projects found.</div>
+            </div>
+        </section>
+
+        <nav class="page-transport" aria-label="Page navigation">
+            <div class="container page-transport-inner">
+                <div class="transport-group">
+                    <a href="../" class="transport-link">&larr; Home</a>
+                </div>
+                <div class="transport-group">
+                    <a href="../team/" class="transport-link">Team &rarr;</a>
+                    <a href="../values/" class="transport-link">Our Values &rarr;</a>
+                    <a href="../contribute/" class="transport-link">How to Contribute &rarr;</a>
+                </div>
+            </div>
+        </nav>
+    </main>
+
+    <div id="footer-placeholder"></div>
+
+    <script src="../js/components.js"></script>
+    <script src="../js/main.js"></script>
+</body>
+
+</html>
+
